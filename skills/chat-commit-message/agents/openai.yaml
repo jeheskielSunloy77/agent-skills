@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat Commit Message"
+  short_description: "Write detailed conventional commits from chat context only"
+  default_prompt: "Write a conventional commit message using only the current conversation context."
